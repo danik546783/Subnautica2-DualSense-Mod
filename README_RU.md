@@ -82,7 +82,7 @@
 1. **Закройте игру и отключите Steam Input:** В библиотеке Steam нажмите правой кнопкой мыши на **Subnautica 2 → Свойства → Контроллер** и выберите **Отключить систему ввода Steam**.
 2. **Откройте папку игры:** В Steam нажмите **Subnautica 2 → Управление → Просмотреть локальные файлы** и перейдите в папку `Subnautica2\Binaries\Win64`.
 3. **Установите UE4SS:** Распакуйте архив `zDEV-UE4SS_v4.0.0.zip` (или новее) в папку `Win64`. Убедитесь, что файл `dwmapi.dll` и папка `ue4ss` находятся рядом с `Subnautica2-Win64-Shipping.exe`. *(Руководство по установке UE4SS)*
-4. **Установите мод:** Скачайте актуальный ZIP-архив мода из раздела [Releases](https://github.com) на GitHub и извлеките папку `Subnautica2DualSense` в `Win64\ue4ss\Mods`.
+4. **Установите мод:** Скачайте актуальный ZIP-архив мода из раздела [Releases](https://github.com/danik546783/Subnautica2-DualSense-Mod/releases/tag/v1.0.0-beta) на GitHub и извлеките папку `Subnautica2DualSense` в `Win64\ue4ss\Mods`.
 5. **Включите мод в списке:** Откройте файл `ue4ss\Mods\mods.txt` и добавьте строку `Subnautica2DualSense : 1` (в начале или конце списка). Копируйте `mods.txt` из архива только в том случае, если у вас ещё нет собственного списка модов.
 6. **Настройте DualSenseX (v1.4.9):**
    - Подключите DualSense (желательно по кабелю USB) и запустите **DualSenseX**.
