@@ -9,6 +9,8 @@
 > This mod was created using AI, and the author has no prior modding/programming experience and doesn't fully understand how everything works under the hood. While the mod is in early access, I cannot recommend downloading or using it—use it entirely at your own risk!
 > 
 > **Help Wanted (Bug Hunting & Feedback):** If you decide to test it anyway, I would really appreciate your help finding bugs, broken triggers, or missing events! Please report any issues or ideas in the [Issues](https://github.com) tab—every report helps improve the mod.
+> 
+> **Future Steam DSX v3.1+ Support:** Currently, this mod is built for the free **DualSenseX v1.4.9**. With enough community support via [DonationAlerts](https://donationalerts.com), I plan to purchase the Steam version of **DSX** and release an upgraded version of the mod with native **HD Haptics** and **Controller Speaker** support!
 
 ## Table of Contents
 
