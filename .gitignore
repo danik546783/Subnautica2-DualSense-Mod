@@ -1,0 +1,21 @@
+/build/
+/dist/
+/out/
+/cmake-build-*/
+/.vs/
+CMakeCache.txt
+CMakeFiles/
+*.dll
+*.lib
+*.exp
+*.pdb
+
+# UE4SS-generated files
+CXXHeaderDump/
+UHTHeaderDump/
+UE4SS_SDK/
+ObjectsDump.txt
+*.usmap
+*.log
+*.log.*
+mods/Subnautica2DualSense/config.json

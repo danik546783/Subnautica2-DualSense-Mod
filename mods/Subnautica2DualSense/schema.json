@@ -1,0 +1,231 @@
+{
+  "strings": {
+    "title": {
+      "label_en": "Subnautica 2 DualSense Settings",
+      "label_ru": "Настройки DualSense для Subnautica 2"
+    },
+    "language": {
+      "label_en": "Language",
+      "label_ru": "Язык"
+    },
+    "en": {
+      "label_en": "EN",
+      "label_ru": "EN"
+    },
+    "ru": {
+      "label_en": "RU",
+      "label_ru": "RU"
+    },
+    "preset": {
+      "label_en": "Preset",
+      "label_ru": "Предустановка"
+    },
+    "custom": {
+      "label_en": "Custom",
+      "label_ru": "Свои настройки"
+    },
+    "apply": {
+      "label_en": "Save / Apply",
+      "label_ru": "Сохранить / применить"
+    },
+    "import": {
+      "label_en": "Import JSON...",
+      "label_ru": "Импорт JSON…"
+    },
+    "export": {
+      "label_en": "Export JSON...",
+      "label_ru": "Экспорт JSON…"
+    },
+    "json_files": {
+      "label_en": "JSON profiles",
+      "label_ru": "Профили JSON"
+    },
+    "ready": {
+      "label_en": "Edit your settings, then select Save / Apply.",
+      "label_ru": "Измените настройки и нажмите «Сохранить / применить»."
+    },
+    "applied": {
+      "label_en": "Settings saved and applied.",
+      "label_ru": "Настройки сохранены и применены."
+    },
+    "imported": {
+      "label_en": "Profile loaded. Select Save / Apply to use it.",
+      "label_ru": "Профиль загружен. Нажмите «Сохранить / применить»."
+    },
+    "exported": {
+      "label_en": "Profile exported.",
+      "label_ru": "Профиль экспортирован."
+    },
+    "read_error": {
+      "label_en": "Could not read the JSON profile.",
+      "label_ru": "Не удалось прочитать профиль JSON."
+    },
+    "write_error": {
+      "label_en": "Could not save the JSON file.",
+      "label_ru": "Не удалось сохранить файл JSON."
+    },
+    "dialog_error": {
+      "label_en": "Could not open the file dialog.",
+      "label_ru": "Не удалось открыть окно выбора файла."
+    }
+  },
+  "parameters": [
+    {
+      "key": "enable_tadpole_triggers",
+      "type": "toggle",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "default": true,
+      "label_en": "Tadpole L2/R2 Controls & Stick Lock",
+      "label_ru": "Управление Головастиком (L2/R2 и блок стика)"
+    },
+    {
+      "key": "enable_tadpole_engine_hum",
+      "type": "toggle",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "default": true,
+      "label_en": "Tadpole Engine Rumble",
+      "label_ru": "Гул двигателя Головастика"
+    },
+    {
+      "key": "enable_aquaglider_rumble",
+      "type": "toggle",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "default": true,
+      "label_en": "Aquaglider Rumble",
+      "label_ru": "Вибрация Аквапланера"
+    },
+    {
+      "key": "enable_tools_feedback",
+      "type": "toggle",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "default": true,
+      "label_en": "Whitelisted Tools Feedback",
+      "label_ru": "Отдача инструментов (Сканер/Строитель/Резонаторы/Мультитул)"
+    },
+    {
+      "key": "enable_damage_rumble",
+      "type": "toggle",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "default": true,
+      "label_en": "Collision & Damage Rumble",
+      "label_ru": "Вибрация при ударах и уроне"
+    },
+    {
+      "key": "enable_predator_roars",
+      "type": "toggle",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "default": true,
+      "label_en": "Predator & Leviathan Roars",
+      "label_ru": "Рёв хищников и Левиафанов"
+    },
+    {
+      "key": "enable_dialogue_pulse",
+      "type": "toggle",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "default": true,
+      "label_en": "PDA & Dialogue Tactile Pulse",
+      "label_ru": "Тактильный отклик на диалоги и КПК"
+    },
+    {
+      "key": "tadpole_engine_rumble",
+      "type": "slider",
+      "min": 0,
+      "max": 0.2,
+      "step": 0.001,
+      "default": 0.012,
+      "label_en": "Tadpole engine intensity",
+      "label_ru": "Интенсивность гула Головастика"
+    },
+    {
+      "key": "impact_trigger_force",
+      "type": "slider",
+      "min": 0,
+      "max": 8,
+      "step": 1,
+      "default": 7,
+      "label_en": "Collision & Damage Trigger Kick",
+      "label_ru": "Отдача курков при ударах и уроне"
+    },
+    {
+      "key": "aquaglider_rumble",
+      "type": "slider",
+      "min": 0,
+      "max": 0.5,
+      "step": 0.01,
+      "default": 0.06,
+      "label_en": "Aquaglider intensity",
+      "label_ru": "Интенсивность вибрации Аквапланера"
+    },
+    {
+      "key": "tools_trigger_intensity",
+      "type": "slider",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.5,
+      "label_en": "Tool trigger intensity",
+      "label_ru": "Интенсивность отдачи инструментов"
+    },
+    {
+      "key": "damage_rumble",
+      "type": "slider",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.55,
+      "label_en": "Collision & damage rumble intensity",
+      "label_ru": "Интенсивность вибрации при ударах и уроне"
+    },
+    {
+      "key": "roar_rumble",
+      "type": "slider",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.65,
+      "label_en": "Roar intensity",
+      "label_ru": "Интенсивность вибрации при рёве"
+    },
+    {
+      "key": "dialogue_pulse",
+      "type": "slider",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.3,
+      "label_en": "Dialogue pulse intensity",
+      "label_ru": "Интенсивность отклика на диалоги"
+    }
+  ],
+  "presets": [
+    {
+      "file": "comfort_soft.json",
+      "label_en": "Comfort Soft",
+      "label_ru": "Мягкий комфорт"
+    },
+    {
+      "file": "balanced.json",
+      "label_en": "Balanced",
+      "label_ru": "Баланс"
+    },
+    {
+      "file": "immersive_heavy.json",
+      "label_en": "Immersive Heavy",
+      "label_ru": "Сильное погружение"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "enable_tadpole_triggers": true,
+  "enable_tadpole_engine_hum": true,
+  "enable_aquaglider_rumble": true,
+  "enable_tools_feedback": true,
+  "enable_damage_rumble": true,
+  "enable_predator_roars": true,
+  "enable_dialogue_pulse": true,
+  "tadpole_engine_rumble": 0.045,
+  "impact_trigger_force": 8,
+  "aquaglider_rumble": 0.16,
+  "tools_trigger_intensity": 0.8,
+  "damage_rumble": 0.8,
+  "roar_rumble": 0.9,
+  "dialogue_pulse": 0.5
+}
