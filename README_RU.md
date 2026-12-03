@@ -1,5 +1,7 @@
 # Мод DualSense для Subnautica 2
 
+Руководство стим: https://steamcommunity.com/sharedfiles/filedetails/?id=3850091002
+
 [English version](README.md)
 
 **Публичная бета · v1.0.0-beta · Windows x64**
