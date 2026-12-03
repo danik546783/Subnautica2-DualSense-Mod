@@ -6,7 +6,9 @@
 
 > [!WARNING]
 > **Early Access & AI-Generated Code Disclaimer**
-> This mod was created using AI, and the author has no prior modding/programming experience and doesn't fully understand how everything works under the hood. While the mod is in early access, I cannot recommend downloading or using it—use it entirely at your own risk and expect bugs!
+> This mod was created using AI, and the author has no prior modding/programming experience and doesn't fully understand how everything works under the hood. While the mod is in early access, I cannot recommend downloading or using it—use it entirely at your own risk!
+> 
+> **Help Wanted (Bug Hunting & Feedback):** If you decide to test it anyway, I would really appreciate your help finding bugs, broken triggers, or missing events! Please report any issues or ideas in the [Issues](https://github.com) tab—every report helps improve the mod.
 
 ## Table of Contents
 
