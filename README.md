@@ -4,6 +4,10 @@
 
 **Public beta · v1.0.0-beta · Windows x64**
 
+> [!WARNING]
+> **Early Access & AI-Generated Code Disclaimer**
+> This mod was created using AI, and the author has no prior modding/programming experience and doesn't fully understand how everything works under the hood. While the mod is in early access, I cannot recommend downloading or using it—use it entirely at your own risk and expect bugs!
+
 ## Table of Contents
 
 - [Overview](#overview)
