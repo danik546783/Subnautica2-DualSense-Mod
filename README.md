@@ -80,15 +80,20 @@ Kickdown engages at the end of trigger travel (98–100%) to allow for controlle
 
 ## Installation
 
-1. Close the game. In Steam, open **Subnautica 2 → Manage → Browse local files**. From the game’s install folder, open `Subnautica2\Binaries\Win64`.
-2. Extract the UE4SS `zDEV-UE4SS_v4.0.0.zip` into that `Win64` directory. Check that `dwmapi.dll` and the `ue4ss` directory sit next to `Subnautica2-Win64-Shipping.exe`. [UE4SS installation guide](https://docs.ue4ss.com/installation-guide.html)
-3. Download `Subnautica2-DualSense-Mod-v1.0.0-beta.zip` from [GitHub Releases](https://github.com/danik546783/Subnautica2-DualSense-Mod/releases). Extract the archive’s `Subnautica2DualSense` folder into `Win64\ue4ss\Mods`.
-4. Open `ue4ss\Mods\mods.txt` and add or enable `Subnautica2DualSense : 1`. Copy the supplied `mods.txt` only if you have no existing list. If UE4SS uses a custom Mods directory or a controlling mod list, install and enable the mod there.
-5. Launch DualSenseX, enable its UDP listener and connect the controller. Start the game, load a save and press **Ctrl + F1**. R2 should resist for one second, then resume its gameplay state. Press **Ctrl + F2** to open the settings.
+1. **Close the game & disable Steam Input:** In your Steam Library, right-click **Subnautica 2 → Properties → Controller** and select **Disable Steam Input**.
+2. **Open the game directory:** In Steam, click **Subnautica 2 → Manage → Browse local files** and navigate to `Subnautica2\Binaries\Win64`.
+3. **Install UE4SS:** Extract `zDEV-UE4SS_v4.0.0.zip` (or newer) into that `Win64` directory. Make sure `dwmapi.dll` and the `ue4ss` folder sit right next to `Subnautica2-Win64-Shipping.exe`. *(UE4SS installation guide)*
+4. **Install the mod:** Download the latest release ZIP from the [Releases](https://github.com) page on GitHub and extract the `Subnautica2DualSense` folder into `Win64\ue4ss\Mods`.
+5. **Enable the mod:** Open `ue4ss\Mods\mods.txt` and add `Subnautica2DualSense : 1` to the list. Only copy the included `mods.txt` if you don't already have an existing mod list.
+6. **Configure DualSenseX (v1.4.9):**
+   - Connect your DualSense controller (USB cable recommended) and launch **DualSenseX**.
+   - On the **Home** tab, set *Controller Emulation* to **Xbox 360** (requires ViGEmBus driver — this is required for in-game grip rumble to work).
+   - Go to the **Settings** tab and enable **UDP Server**.
+7. **Launch & test:** Start the game, load a save, and press **Ctrl + F1** — the right trigger (`R2`) should resist for one second, then return to normal. Press **Ctrl + F2** to open the in-game settings overlay.
 
-The bridge sends to `127.0.0.1`. It reads `C:\Temp\DualSenseX\DualSenseX_PortNumber.txt` first, then `%LOCALAPPDATA%\DSX\DSX_UDP_PortNumber.txt`, and falls back to UDP port `6969`. If you change the port, restart the game before testing it again.
-
-To use **Ctrl + R**, set `EnableHotReloadSystem = 1` and `HotReloadKey = R` under `[General]` in `ue4ss\UE4SS-settings.ini`. Hot reload affects all UE4SS mods. Restart the game when replacing the bridge DLL. [UE4SS Lua mod guide](https://docs.ue4ss.com/guides/creating-a-lua-mod.html#applying-code-changes)
+> **Ports & Hot-Reload Notes:**
+> - The bridge sends packets to `127.0.0.1`, reading the port from `C:\Temp\DualSenseX\DualSenseX_PortNumber.txt` first, then `%LOCALAPPDATA%\DSX\DSX_UDP_PortNumber.txt`, and falling back to UDP port `6969`. Restart the game if you change the port.
+> - To use **Ctrl + R** script hot-reload, set `EnableHotReloadSystem = 1` and `HotReloadKey = R` under `[General]` in `ue4ss\UE4SS-settings.ini` (always restart the game completely when updating `DSXBridge.dll`).
 
 ## Settings Overlay & Profiles
 
