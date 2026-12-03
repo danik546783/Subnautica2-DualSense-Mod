@@ -83,7 +83,7 @@ Kickdown engages at the end of trigger travel (98–100%) to allow for controlle
 1. **Close the game & disable Steam Input:** In your Steam Library, right-click **Subnautica 2 → Properties → Controller** and select **Disable Steam Input**.
 2. **Open the game directory:** In Steam, click **Subnautica 2 → Manage → Browse local files** and navigate to `Subnautica2\Binaries\Win64`.
 3. **Install UE4SS:** Extract `zDEV-UE4SS_v4.0.0.zip` (or newer) into that `Win64` directory. Make sure `dwmapi.dll` and the `ue4ss` folder sit right next to `Subnautica2-Win64-Shipping.exe`. *(UE4SS installation guide)*
-4. **Install the mod:** Download the latest release ZIP from the [Releases](https://github.com) page on GitHub and extract the `Subnautica2DualSense` folder into `Win64\ue4ss\Mods`.
+4. **Install the mod:** Download the latest release ZIP from the [Releases]([[https://github.com/danik546783/Subnautica2-DualSense-Mod/releases/tag/v1.0.0-beta) page on GitHub and extract the `Subnautica2DualSense` folder into `Win64\ue4ss\Mods`.
 5. **Enable the mod:** Open `ue4ss\Mods\mods.txt` and add `Subnautica2DualSense : 1` to the list. Only copy the included `mods.txt` if you don't already have an existing mod list.
 6. **Configure DualSenseX (v1.4.9):**
    - Connect your DualSense controller (USB cable recommended) and launch **DualSenseX**.
